@@ -47,29 +47,11 @@ The project is organized into several classes, each representing a key entity in
 
 The `main.cpp` file orchestrates the user interface, allowing users to select their role (librarian or visitor) and access the relevant functionalities.
 
-## How to Run the Project
-
-1.  **Clone the repository:**
-    ```bash
-    git clone <your-repository-url>
-    cd <your-repository-name>
-    ```
-2.  **Compile the C++ code:**
-    You will need a C++ compiler (e.g., g++, MSVC).
-    ```bash
-    g++ -o library Library.cpp CBook.cpp CClient.cpp CLibrarian.cpp CMembership.cpp -Wl,-subsystem,console -luser32
-    ```
-    *(Note: The `-Wl,-subsystem,console -luser32` flags are specific to MinGW/g++ on Windows for `windows.h` functions.)*
-3.  **Run the executable:**
-    ```bash
-    ./library
-    ```
-
 ## Usage
 
 Upon launching the application, you will be prompted to select your user type:
 
-*   **Librarian (Administrator):** Requires a login (`admin`) and password (`1111`). Provides full management capabilities.
+*   **Librarian (Administrator):** Provides full management capabilities.
 *   **Visitor:** Access to client-facing features.
 
 Follow the on-screen menus to navigate through the various functions.
